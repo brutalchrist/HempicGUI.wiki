@@ -1,3 +1,3 @@
-Welcome to the HempicGUI wiki!
+## Bienvenido!
 
 ![HempicGUI](http://brutalchrist.info/imagenes/hempicGUI.png)
